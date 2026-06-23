@@ -6,3 +6,73 @@
  body{
     background-color: #ffcab1;
  }
+
+ header h1{
+   display: flex;
+   background-color: yellow;
+   color: black;
+   justify-self: center;
+   border: 1px solid green;
+   padding: 20px;
+   margin-bottom: 13px;
+ }
+ header nav{
+   
+   display: flex;
+   background-color: yellow;
+   color: chartreuse;
+   justify-self: center;
+   border: 1px solid green;
+   padding: 20px;
+   margin-bottom: 13px;
+   
+ }
+ nav a{
+   color: black;
+   display: flex;
+   justify-content: space-between;
+ }
+ #about{
+   border: 1px solid yellow;
+   padding: 3px;
+   margin-right: 5px;
+ }
+ #services{
+   border: 1px solid yellow;
+   padding: 3px;
+   margin-right: 5px;
+ }
+ #image
+{
+   display: flex;
+   gap: 15px;
+   justify-content: center;
+
+}
+#proposition p {
+   font-size: larger;
+   padding: 23px;
+}
+#proposition h2{
+padding: 23px;
+}
+footer{
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   border: 1px solid yellow;
+   color: yellow;
+   margin-bottom: 30px;
+   padding: 23px;
+   gap: 3px;
+}
+nav{
+   display: flex;
+   flex-direction: row;
+   gap: 20px;
+   
+}
+#Menu
+{
+   font-size: medium;
+}
